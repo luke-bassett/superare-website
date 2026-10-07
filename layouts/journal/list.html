@@ -37,7 +37,7 @@
           {{ end }}
           <div class="journal-entry__body">
             <div class="journal-entry__meta">
-              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+              {{ partial "journal-date.html" . }}
               {{ with .Params.location }}<span class="journal-entry__loc">&nbsp;·&nbsp; {{ . }}</span>{{ end }}
             </div>
             <h2 class="journal-entry__title">

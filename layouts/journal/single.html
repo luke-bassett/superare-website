@@ -22,7 +22,7 @@
       <a href="/journal/" class="journal-back">← Journal</a>
       <h1>{{ .Title }}</h1>
       <p class="journal-hero__meta">
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        {{ partial "journal-date.html" . }}
         {{ with .Params.location }}<span>&nbsp;·&nbsp; {{ . }}</span>{{ end }}
       </p>
       {{ with .Params.photo_credit }}<p class="journal-hero__credit">{{ . | markdownify }}</p>{{ end }}

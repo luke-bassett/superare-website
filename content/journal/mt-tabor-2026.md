@@ -1,5 +1,6 @@
 ---
 title: "Mt Tabor Series 2026"
+start_date: 2026-06-03
 date: 2026-07-22
 location: "Mt Tabor, Portland, OR"
 results_url: "https://obra.org/events/29178/results"
