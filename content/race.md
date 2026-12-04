@@ -1,4 +1,4 @@
 ---
-title: "Banana Belt Road Race 2026"
+title: "Banana Belt Road Race 2027"
 layout: "race"
 ---
